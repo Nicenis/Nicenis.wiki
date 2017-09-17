@@ -69,7 +69,7 @@ Nicenis is a small library especially for the Windows Presentation Foundation.
     *   DependencyObjectHelper
     *   DragMover
     *   DragResizer
-    *   [DragSource](/wikipage?title=Nicenis.Windows.DragSource%20Class%20Tutorial&referringTitle=Home)
+    *   [DragSource](../Nicenis.Windows.DragSource-Class-Tutorial)
     *   [DropTarget](/wikipage?title=Nicenis.Windows.DropTarget%20Class%20Tutorial&referringTitle=Home)
     *   HoverBehavior
     *   WindowHelper
