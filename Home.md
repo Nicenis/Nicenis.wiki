@@ -7,7 +7,7 @@ Nicenis is a small library especially for the Windows Presentation Foundation.
     *   StaticArray
 
 *   Nicenis.ComponentModel
-    *   [PropertyObservable(https://github.com/Nicenis/Nicenis/wiki/Nicenis.ComponentModel.PropertyObservable-Class)
+    *   [PropertyObservable](https://github.com/Nicenis/Nicenis/wiki/Nicenis.ComponentModel.PropertyObservable-Class)
 
 *   Nicenis.Security.Cryptography
     *   StringEncrypter
