@@ -31,7 +31,7 @@ This is an example:
 
 It will look like this image if you drag the border.
 
-[image:Nicenis.Windows.DragSource Sample Image.png]
+![Sample Image](https://github.com/Nicenis/Nicenis-Documentation-Files/blob/master/Nicenis.Windows.DragSource%20Tutorial/Sample%20Image.png)
 
 The position you click in the border is not preserved by default when it is dragged. You can use the following attached properties to solve it.
 * **VisualFeedbackOffset**: An offset that is pointed by a pointing device in the visual drag feedback.
@@ -57,7 +57,7 @@ This is a refined example.
 </Window>
 ```
 
-[file:Download the sample project|DragSourceSample.zip]
+[Download the sample project](https://github.com/Nicenis/Nicenis-Documentation-Files/blob/master/Nicenis.Windows.DragSource%20Tutorial/DragSourceSample.zip)
 
 # Lazy Data Object Creation
 You can set the Data attached property to an implementation of the IDataObjectProvider interface.
@@ -127,8 +127,7 @@ public partial class MainWindow : Window
         />
 </Window>
 ```
-
-[file:Download the sample project|DragSourceSample - IDataObjectProvider.zip]
+[Download the sample project](https://github.com/Nicenis/Nicenis-Documentation-Files/blob/master/Nicenis.Windows.DragSource%20Tutorial/DragSourceSample%20-%20IDataObjectProvider.zip)
 
 # Custom Visual Feedback
 If you need to customize the dragged image called visual feedback, you can use the VisualFeedback attached property.
@@ -160,9 +159,9 @@ The following code uses an ellipse as a custom visual feedback.
 
 It will look like the following if you drag the border.
 
-[image:Nicenis.Windows.DragSource Sample Image - Custom Visual Feedback.png]
+![Custom Visual Feedback](https://github.com/Nicenis/Nicenis-Documentation-Files/blob/master/Nicenis.Windows.DragSource%20Tutorial/Custom%20Visual%20Feedback.png)
 
-[file:Download the sample project|DragSourceSample - Custom Visual Feedback.zip]
+[Download the sample project](https://github.com/Nicenis/Nicenis-Documentation-Files/blob/master/Nicenis.Windows.DragSource%20Tutorial/DragSourceSample%20-%20Custom%20Visual%20Feedback.zip)
 
 Visual feedback inherits data source's DataContext by default. You can override it by using the following attached property.
 * **VisualFeedbackDataContext**: An object that is set to the data context of the visual drag feedback.
