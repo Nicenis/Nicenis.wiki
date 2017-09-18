@@ -127,7 +127,7 @@ public partial class MainWindow : Window
         />
 </Window>
 ```
-[Download the sample project](https://github.com/Nicenis/Nicenis-Documentation-Files/blob/master/Nicenis.Windows.DragSource%20Tutorial/DragSourceSample%20-%20IDataObjectProvider.zip)
+[Download the sample project](https://github.com/Nicenis/Nicenis-Documentation-Files/raw/master/Nicenis.Windows.DragSource%20Tutorial/DragSourceSample%20-%20IDataObjectProvider.zip)
 
 # Custom Visual Feedback
 If you need to customize the dragged image called visual feedback, you can use the VisualFeedback attached property.
@@ -161,7 +161,7 @@ It will look like the following if you drag the border.
 
 ![Custom Visual Feedback](https://github.com/Nicenis/Nicenis-Documentation-Files/blob/master/Nicenis.Windows.DragSource%20Tutorial/Custom%20Visual%20Feedback.png)
 
-[Download the sample project](https://github.com/Nicenis/Nicenis-Documentation-Files/blob/master/Nicenis.Windows.DragSource%20Tutorial/DragSourceSample%20-%20Custom%20Visual%20Feedback.zip)
+[Download the sample project](https://github.com/Nicenis/Nicenis-Documentation-Files/raw/master/Nicenis.Windows.DragSource%20Tutorial/DragSourceSample%20-%20Custom%20Visual%20Feedback.zip)
 
 Visual feedback inherits data source's DataContext by default. You can override it by using the following attached property.
 * **VisualFeedbackDataContext**: An object that is set to the data context of the visual drag feedback.
