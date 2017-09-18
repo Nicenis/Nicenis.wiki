@@ -373,8 +373,3 @@ public partial class Test : PropertyObservable
 ```
 
 But be warned, like the PropertyValueChanged event, the PropertyValueChanging event is only raised when you set a property value by a SetProperty method. Besides, the OldValue and NewValue are not type safe. And the PropertyValueChanging event is raised before the onChaning callback is called.
-
-# Supported Preprocessor Symbols
-
-You can use the following preprocessor symbols:
-* **NICENIS_4C**: Define this symbol if you want to compile with the .NET Framework 4 Client Profile.
