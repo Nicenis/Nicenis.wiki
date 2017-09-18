@@ -57,7 +57,7 @@ This is a refined example.
 </Window>
 ```
 
-[Download the sample project](https://github.com/Nicenis/Nicenis-Documentation-Files/blob/master/Nicenis.Windows.DragSource%20Tutorial/DragSourceSample.zip)
+[Download the sample project](https://github.com/Nicenis/Nicenis-Documentation-Files/raw/master/Nicenis.Windows.DragSource%20Tutorial/DragSourceSample.zip)
 
 # Lazy Data Object Creation
 You can set the Data attached property to an implementation of the IDataObjectProvider interface.
