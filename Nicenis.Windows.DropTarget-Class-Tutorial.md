@@ -64,5 +64,4 @@ It looks like this image if you hover a dragged item.
 
 ![Sample Image](https://github.com/Nicenis/Nicenis-Documentation-Files/blob/master/Nicenis.Windows.DropTarget%20Tutorial/Sample%20Image.png)
 
-[Download the ](https://github.com/Nicenis/Nicenis-Documentation-Files/raw/master/Nicenis.Windows.DropTarget%20Tutorial/DropTargetSample.zip)
-[file:Download the sample project|DropTargetSample.zip]
+[Download the sample project](https://github.com/Nicenis/Nicenis-Documentation-Files/raw/master/Nicenis.Windows.DropTarget%20Tutorial/DropTargetSample.zip)
