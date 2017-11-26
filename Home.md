@@ -62,7 +62,12 @@ Nicenis is a small library especially for the Windows Presentation Foundation.
 
 *   Nicenis.Windows.Threading
     *   DelayInvoker
-    *   DispatcherHelper
+    *   DispatcherExtensions
+
+*   Nicenis.Windows.ViewModels
+    *   DispatcherViewModelBase
+    *   FrameworkViewModelBase
+    *   ViewModelBase
 
 *   Nicenis.Windows
     *   CustomWindow
