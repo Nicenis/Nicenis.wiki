@@ -71,13 +71,13 @@ Nicenis is a small library especially for the Windows Presentation Foundation.
 
 *   Nicenis.Windows
     *   CustomWindow
-    *   DependencyObjectHelper
+    *   DependencyObjectExtensions
     *   DragMover
     *   DragResizer
     *   [DragSource](https://github.com/Nicenis/Nicenis/wiki/Nicenis.Windows.DragSource-Class-Tutorial)
     *   [DropTarget](https://github.com/Nicenis/Nicenis/wiki/Nicenis.Windows.DropTarget-Class-Tutorial)
     *   HoverBehavior
-    *   WindowHelper
+    *   WindowExtensions
 
 *   Nicenis
     *   Booleany
