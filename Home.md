@@ -82,4 +82,4 @@ Nicenis is a small library especially for the Windows Presentation Foundation.
 *   Nicenis
     *   Booleany
     *   Disposable
-    *   [WeakEventHandler](/wikipage?title=Nicenis.WeakEventHandler%20Class&referringTitle=Home)
+    *   [WeakEventHandler](https://github.com/Nicenis/Nicenis/wiki/Nicenis.WeakEventHandler-Class)
