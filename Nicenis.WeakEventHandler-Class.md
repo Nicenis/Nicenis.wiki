@@ -232,8 +232,11 @@ public partial class EventSource
 
     protected virtual void OnEventRaised()
     {
+        WeakEventHandler cloned = null;
         lock (_eventRaised)
-            _eventRaised.Invoke(sender: this);
+            cloned = _eventRaised.Clone();
+
+        cloned.Invoke(sender: this);
     }
 }
 ```
