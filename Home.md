@@ -25,37 +25,37 @@ Nicenis is a small library especially for the Windows Presentation Foundation.
     *   AllFalsyToHiddenConverter
     *   AllFalsyToTrueConverter
     *   AllFalsyToVisibleConverter
-    *   AllFalsyToVisibleOtherwiseHiddenConverter
+    *   AllFalsyToVisibleHConverter (AllFalsyToVisibleOtherwiseHiddenConverter)
     *   AnyFalsyToCollapsedConverter
     *   AnyFalsyToFalseConverter
     *   AnyFalsyToHiddenConverter
     *   AnyFalsyToTrueConverter
     *   AnyFalsyToVisibleConverter
-    *   AnyFalsyToVisibleOtherwiseHiddenConverter
+    *   AnyFalsyToVisibleHConverter (AnyFalsyToVisibleOtherwiseHiddenConverter)
     *   FalsyToCollapsedConverter
     *   FalsyToFalseConverter
     *   FalsyToHiddenConverter
     *   FalsyToTrueConverter
     *   FalsyToVisibleConverter
-    *   FalsyToVisibleOtherwiseHiddenConverter
+    *   FalsyToVisibleHConverter (FalsyToVisibleOtherwiseHiddenConverter)
     *   AllTruthyToCollapsedConverter
     *   AllTruthyToFalseConverter
     *   AllTruthyToHiddenConverter
     *   AllTruthyToTrueConverter
     *   AllTruthyToVisibleConverter
-    *   AllTruthyToVisibleOtherwiseHiddenConverter
+    *   AllTruthyToVisibleHConverter (AllTruthyToVisibleOtherwiseHiddenConverter)
     *   AnyTruthyToCollapsedConverter
     *   AnyTruthyToFalseConverter
     *   AnyTruthyToHiddenConverter
     *   AnyTruthyToTrueConverter
     *   AnyTruthyToVisibleConverter
-    *   AnyTruthyToVisibleOtherwiseHiddenConverter
+    *   AnyTruthyToVisibleHConverter (AnyTruthyToVisibleOtherwiseHiddenConverter)
     *   TruthyToCollapsedConverter
     *   TruthyToFalseConverter
     *   TruthyToHiddenConverter
     *   TruthyToTrueConverter
     *   TruthyToVisibleConverter
-    *   TruthyToVisibleOtherwiseHiddenConverter
+    *   TruthyToVisibleHConverter (TruthyToVisibleOtherwiseHiddenConverter)
 
 *   Nicenis.Windows.Data
     *   LocalStringExtension
