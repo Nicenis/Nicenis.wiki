@@ -58,7 +58,7 @@ Nicenis is a small library especially for the Windows Presentation Foundation.
     *   TruthyToVisibleHConverter (TruthyToVisibleOtherwiseHiddenConverter)
 
 *   Nicenis.Windows.Data
-    *   LocalStringExtension
+    *   [LocalStringExtension](https://github.com/Nicenis/Nicenis/wiki/Nicenis.Windows.Data.LocalStringExtension-Class)
 
 *   Nicenis.Windows.Shell
     *   ShellFileInfo
