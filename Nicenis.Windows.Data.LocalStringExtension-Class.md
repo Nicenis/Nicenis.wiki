@@ -40,7 +40,7 @@ That's it.
 # Multiple UI threads
 
 The LocalStringExtension is designed with multiple UI threads in mind.
-If multiple UI threads are used in you app, you can refresh resource strings in all UI threads like this:
+If multiple UI threads are used in your app, you can refresh resource strings in all UI threads like this:
 
 ```C#
 // Refreshes resource strings in all UI threads.
