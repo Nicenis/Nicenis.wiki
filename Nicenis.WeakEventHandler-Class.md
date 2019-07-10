@@ -94,8 +94,8 @@ public partial class EventSource
 
     public event EventHandler EventRaised
     {
-        add { _eventRaised += value; }
-        remove { _eventRaised -= value; }
+        add { _eventRaised.Add(value); }
+        remove { _eventRaised.Remove(value); }
     }
 
     protected virtual void OnEventRaised()
@@ -125,8 +125,8 @@ public partial class EventSource
 
     public event EventHandler<EventRaised2EventArgs> EventRaised2
     {
-        add { _eventRaised2 += value; }
-        remove { _eventRaised2 -= value; }
+        add { _eventRaised2.Add(value); }
+        remove { _eventRaised2.Remove(value); }
     }
 
     protected virtual void OnEventRaised2(EventRaised2EventArgs e)
@@ -221,12 +221,12 @@ public partial class EventSource
         add
         {
             lock (_eventRaised)
-                _eventRaised += value;
+                _eventRaised.Add(value);
         }
         remove
         {
             lock (_eventRaised)
-                _eventRaised -= value;
+                _eventRaised.Remove(value);
         }
     }
 
